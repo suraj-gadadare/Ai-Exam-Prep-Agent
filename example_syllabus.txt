@@ -1,0 +1,36 @@
+Mathematics - Final Exam Syllabus
+
+Chapter 1: Algebra
+- Linear equations and inequalities
+- Quadratic equations and formulas
+- Polynomials and factorization
+- Systems of equations
+- Exponential and logarithmic functions
+
+Chapter 2: Calculus
+- Limits and continuity
+- Differentiation rules and applications
+- Integration techniques
+- Definite and indefinite integrals
+- Applications of derivatives and integrals
+
+Chapter 3: Geometry
+- Properties of triangles and circles
+- Coordinate geometry
+- Vectors and 3D geometry
+- Transformations
+- Trigonometric identities
+
+Chapter 4: Statistics & Probability
+- Measures of central tendency
+- Probability distributions
+- Normal distribution
+- Hypothesis testing
+- Correlation and regression
+
+Chapter 5: Discrete Mathematics
+- Set theory
+- Logic and proofs
+- Combinatorics
+- Graph theory
+- Number theory basics
